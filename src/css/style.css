@@ -1,0 +1,112 @@
+.loading {
+  display: none;
+}
+
+/* Category Badges & Icons */
+.cat-beef-bg {
+  background-color: #fff1f2;
+  border-color: #fecdd3;
+}
+.cat-beef-icon {
+  background-color: #f43f5e;
+  color: white;
+}
+
+.cat-chicken-bg {
+  background-color: #fffbeb;
+  border-color: #fde68a;
+}
+.cat-chicken-icon {
+  background-color: #f59e0b;
+  color: white;
+}
+
+.cat-dessert-bg {
+  background-color: #fdf2f8;
+  border-color: #fbcfe8;
+}
+.cat-dessert-icon {
+  background-color: #ec4899;
+  color: white;
+}
+
+.cat-lamb-bg {
+  background-color: #fff7ed;
+  border-color: #fed7aa;
+}
+.cat-lamb-icon {
+  background-color: #f97316;
+  color: white;
+}
+
+.cat-misc-bg {
+  background-color: #f8fafc;
+  border-color: #e2e8f0;
+}
+.cat-misc-icon {
+  background-color: #64748b;
+  color: white;
+}
+
+.cat-pasta-bg {
+  background-color: #fefce8;
+  border-color: #fef08a;
+}
+.cat-pasta-icon {
+  background-color: #eab308;
+  color: white;
+}
+
+.cat-pork-bg {
+  background-color: #fff1f2;
+  border-color: #fecdd3;
+}
+.cat-pork-icon {
+  background-color: #f43f5e;
+  color: white;
+}
+
+.cat-seafood-bg {
+  background-color: #f0f9ff;
+  border-color: #bae6fd;
+}
+.cat-seafood-icon {
+  background-color: #0284c7;
+  color: white;
+}
+
+.cat-side-bg {
+  background-color: #ecfdf5;
+  border-color: #a7f3d0;
+}
+.cat-side-icon {
+  background-color: #10b981;
+  color: white;
+}
+
+.cat-starter-bg {
+  background-color: #ecfeff;
+  border-color: #a5f3fc;
+}
+.cat-starter-icon {
+  background-color: #0891b2;
+  color: white;
+}
+
+.cat-vegan-bg {
+  background-color: #f0fdf4;
+  border-color: #bbf7d0;
+}
+.cat-vegan-icon {
+  background-color: #16a34a;
+  color: white;
+}
+
+.cat-veg-bg {
+  background-color: #f7fee7;
+  border-color: #d9f99d;
+}
+.cat-veg-icon {
+  background-color: #65a30d;
+  color: white;
+}
